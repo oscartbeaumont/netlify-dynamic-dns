@@ -147,10 +147,10 @@ github.com/go-openapi/runtime v0.19.12/go.mod h1:dhGWCTKRXlAfGnQG0ONViOZpjfg0m2g
 github.com/go-openapi/runtime v0.19.15/go.mod h1:dhGWCTKRXlAfGnQG0ONViOZpjfg0m2gUt9nTQPQZuoo=
 github.com/go-openapi/runtime v0.19.16/go.mod h1:5P9104EJgYcizotuXhEuUrzVc+j1RiSjahULvYmlv98=
 github.com/go-openapi/runtime v0.19.24/go.mod h1:Lm9YGCeecBnUUkFTxPC4s1+lwrkJ0pthx8YvyjCfkgk=
-github.com/go-openapi/runtime v0.35.1 h1:SLRlGEiy0bBNHi41ehh9ThbmlxiQa/GWywSD3DWIg2k=
-github.com/go-openapi/runtime v0.35.1/go.mod h1:fyCJFY/cYMdnNCIBUAfQ+z5qIo7vgH1TnTYRXH1vw78=
-github.com/go-openapi/runtime/server-middleware v0.35.1 h1:TFI5CuANNaG5qHKnusWWD8dV07T90QQ4Z7QMCYp0El4=
-github.com/go-openapi/runtime/server-middleware v0.35.1/go.mod h1:29DxzFGnMpZEhHhntXJSf88RQkR1IvKwseaJitYfOPg=
+github.com/go-openapi/runtime v0.36.0 h1:xnH5P52flA82xpRt2wZPhm2BallySu26IfKQ7rz3Abs=
+github.com/go-openapi/runtime v0.36.0/go.mod h1:ObgGwgNsfEsZAVw3hbnj9A930+5RqHRWhAS80QFqi9g=
+github.com/go-openapi/runtime/server-middleware v0.36.0 h1:aQsLpdcRwEwwDS2/Jca5EmJSPWyBCLEW4pNPDr1zxgQ=
+github.com/go-openapi/runtime/server-middleware v0.36.0/go.mod h1:29DxzFGnMpZEhHhntXJSf88RQkR1IvKwseaJitYfOPg=
 github.com/go-openapi/spec v0.17.0/go.mod h1:XkF/MOi14NmjsfZ8VtAKf8pIlbZzyoTvZsdfssdxcBI=
 github.com/go-openapi/spec v0.18.0/go.mod h1:XkF/MOi14NmjsfZ8VtAKf8pIlbZzyoTvZsdfssdxcBI=
 github.com/go-openapi/spec v0.19.2/go.mod h1:sCxk3jxKgioEJikev4fgkNmwS+3kuYdJtcsZsD5zxMY=

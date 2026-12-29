@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/alexflint/go-arg v1.6.1
-	github.com/go-openapi/runtime v0.35.1
+	github.com/go-openapi/runtime v0.36.0
 	github.com/go-openapi/strfmt v0.28.2
 	github.com/miekg/dns v1.1.74
 	github.com/netlify/open-api v1.4.0
@@ -30,7 +30,7 @@ require (
 	github.com/go-openapi/jsonpointer v1.0.4 // indirect
 	github.com/go-openapi/jsonreference v1.0.4 // indirect
 	github.com/go-openapi/loads v0.27.0 // indirect
-	github.com/go-openapi/runtime/server-middleware v0.35.1 // indirect
+	github.com/go-openapi/runtime/server-middleware v0.36.0 // indirect
 	github.com/go-openapi/spec v1.0.4 // indirect
 	github.com/go-openapi/swag v0.29.2 // indirect
 	github.com/go-openapi/swag/cmdutils v0.29.2 // indirect
