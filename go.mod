@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/alexflint/go-arg v1.6.1
 	github.com/go-openapi/runtime v0.36.0
-	github.com/go-openapi/strfmt v0.28.2
+	github.com/go-openapi/strfmt v0.29.0
 	github.com/miekg/dns v1.1.74
 	github.com/netlify/open-api v1.4.0
 	golang.org/x/term v0.49.0
